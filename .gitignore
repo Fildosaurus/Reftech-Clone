@@ -1,0 +1,5 @@
+node_modules/
+.claude/
+*.png
+playwright/
+package-lock.json

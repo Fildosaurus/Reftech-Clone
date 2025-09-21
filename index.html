@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reftech.cz - Montáž, optimalizace a servis tepelných čerpadel a klimatizací</title>
+    <meta name="description" content="Spolehlivá řešení tepelných čerpadel a klimatizací, která zvyšují energetickou efektivitu. Profesionální montáž, servis a optimalizace.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cookie Consent Modal -->
+    <div id="cookie-modal" class="cookie-modal">
+        <div class="cookie-content">
+            <h3>Cookies na této stránce</h3>
+            <p>Používáme cookies pro analýzu návštěvnosti a zlepšování uživatelského zážitku.</p>
+            <div class="cookie-buttons">
+                <button onclick="acceptCookies()" class="cookie-accept">Přijmout vše</button>
+                <button onclick="declineCookies()" class="cookie-decline">Odmítnout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Top Red Bar -->
+    <div class="top-bar">
+            <div class="top-bar-content">
+                <span class="phone-info">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    +420 797 757 684
+                </span>
+            </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <svg width="140" height="50" viewBox="0 0 140 50" fill="none">
+                        <defs>
+                            <!-- Complex radial gradient for logo -->
+                            <radialGradient id="logoGradient" cx="50%" cy="50%" r="70%">
+                                <stop offset="0%" style="stop-color:#FF6B6B;stop-opacity:1" />
+                                <stop offset="30%" style="stop-color:#E63946;stop-opacity:1" />
+                                <stop offset="70%" style="stop-color:#DC2626;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#B91C1C;stop-opacity:1" />
+                            </radialGradient>
+                            <!-- Inner spiral gradient -->
+                            <radialGradient id="innerSpiral" cx="50%" cy="50%" r="50%">
+                                <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.9" />
+                                <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0.3" />
+                            </radialGradient>
+                        </defs>
+
+                        <!-- Background circle with shadow effect -->
+                        <circle cx="25" cy="25" r="20" fill="url(#logoGradient)" stroke="#B91C1C" stroke-width="0.5"/>
+
+                        <!-- Complex multi-layer spiral design -->
+                        <!-- Outer spiral layer -->
+                        <path d="M25 7 Q38 12 35 25 Q32 38 25 35 Q12 32 15 25 Q18 12 25 15 Q32 18 30 25 Q28 32 25 30 Q18 28 20 25 Q22 18 25 20"
+                              fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.95"/>
+
+                        <!-- Middle spiral layer -->
+                        <path d="M25 10 Q35 15 33 25 Q30 35 25 33 Q15 30 17 25 Q20 15 25 17 Q30 20 29 25 Q27 30 25 29 Q20 27 21 25 Q23 20 25 21"
+                              fill="none" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+
+                        <!-- Inner spiral layer -->
+                        <path d="M25 13 Q32 17 31 25 Q29 33 25 31 Q17 29 19 25 Q21 17 25 19 Q29 21 28 25 Q27 29 25 28 Q21 27 22 25 Q23 21 25 22"
+                              fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.9"/>
+
+                        <!-- Core spiral -->
+                        <path d="M25 16 Q29 19 28 25 Q27 31 25 30 Q19 29 20 25 Q21 19 25 20 Q28 21 27 25 Q26 29 25 28 Q21 27 22 25"
+                              fill="none" stroke="url(#innerSpiral)" stroke-width="1.2" stroke-linecap="round"/>
+
+                        <!-- Decorative outer swirls -->
+                        <path d="M12 12 Q18 8 25 12 Q32 16 35 25 Q32 34 25 38 Q18 34 15 25 Q18 16 25 20"
+                              fill="none" stroke="white" stroke-width="0.8" stroke-linecap="round" opacity="0.4"/>
+
+                        <path d="M38 12 Q32 8 25 12 Q18 16 15 25 Q18 34 25 38 Q32 34 35 25 Q32 16 25 20"
+                              fill="none" stroke="white" stroke-width="0.8" stroke-linecap="round" opacity="0.4"/>
+
+                        <!-- Central highlight dot -->
+                        <circle cx="25" cy="25" r="2.5" fill="white" opacity="0.9"/>
+                        <circle cx="25" cy="25" r="1.5" fill="#FF6B6B" opacity="0.7"/>
+
+                        <!-- Company text with better font -->
+                        <text x="55" y="32" font-family="Poppins, sans-serif" font-size="20" font-weight="700" fill="#B91C1C" letter-spacing="-0.5px">Reftech</text>
+                    </svg>
+                </div>
+                <nav class="navigation">
+                    <ul class="nav-menu">
+                        <li><a href="#tepelna-cerpadla">Tepelná čerpadla</a></li>
+                        <li><a href="#klimatizace">Klimatizace</a></li>
+                        <li><a href="#servis">Servis</a></li>
+                        <li><a href="#kontakt">Kontakt</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Montáž, optimalizace a servis tepelných čerpadel a klimatizací</h1>
+                    <p>Spolehlivá řešení, která zvyšují energetickou efektivitu a zajišťují dlouhodobou funkčnost. Jistotu kvalitně odvedené práce a maximálního komfortu</p>
+                    <a href="#kontakt" class="cta-button">Chci návrh řešení</a>
+                </div>
+                <div class="hero-image">
+                    <img src="https://reftech.cz/wp-content/uploads/2025/02/Homepage-hero-v2.webp" alt="Tepelná čerpadla a klimatizace">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Cards Section -->
+    <section class="products">
+        <div class="container">
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://reftech.cz/wp-content/uploads/2025/02/Homepage-hero-v2.webp" alt="Tepelná čerpadla vzduch-voda">
+                    </div>
+                    <div class="product-content">
+                        <h3>Tepelná čerpadla vzduch-voda</h3>
+                        <p>Moderní a ekologické řešení vytápění s vysokou účinností. Úspora až 70% nákladů na vytápění oproti klasickým systémům.</p>
+                        <a href="#kontakt" class="product-cta">Více informací</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://reftech.cz/wp-content/uploads/2025/02/Homepage-hero-v2.webp" alt="Klimatizace">
+                    </div>
+                    <div class="product-content">
+                        <h3>Klimatizace</h3>
+                        <p>Kvalitní klimatizační jednotky pro celoroční komfort ve vašich prostorách. Split i multi-split systémy od renomovaných výrobců.</p>
+                        <a href="#kontakt" class="product-cta">Více informací</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process">
+        <div class="container">
+            <h2>Spolupráce probíhá takto</h2>
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-icon">
+                        <div class="step-number">01</div>
+                    </div>
+                    <div class="step-content">
+                        <h3>Konzultace a analýza potřeb</h3>
+                        <p>Provedeme důkladnou analýzu vašich potřeb a prostorů. Navštívíme vás na místě a provedeme odborné měření. Zhodnotíme energetické nároky objektu a navrhneme nejvhodnější řešení.</p>
+                        <div class="step-features">
+                            <span>✓ Bezplatná konzultace na místě</span>
+                            <span>✓ Odborné měření a analýza</span>
+                            <span>✓ Posouzení energetických nároků</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-icon">
+                        <div class="step-number">02</div>
+                    </div>
+                    <div class="step-content">
+                        <h3>Návrh optimálního řešení</h3>
+                        <p>Na základě provedené analýzy navrhneme nejvhodnější technické řešení s ohledem na vaše požadavky, rozpočet a specifika objektu. Vybereme kvalitní zařízení od ověřených výrobců.</p>
+                        <div class="step-features">
+                            <span>✓ Technický návrh na míru</span>
+                            <span>✓ Výběr kvalitního zařízení</span>
+                            <span>✓ Kalkulace provozních úspor</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-icon">
+                        <div class="step-number">03</div>
+                    </div>
+                    <div class="step-content">
+                        <h3>Detailní cenová nabídka</h3>
+                        <p>Připravíme transparentní a detailní cenovou nabídku včetně všech komponentů, materiálu, práce a servisu. Nabízíme různé možnosti financování a dotačních programů.</p>
+                        <div class="step-features">
+                            <span>✓ Transparentní kalkulace</span>
+                            <span>✓ Možnosti financování</span>
+                            <span>✓ Pomoc s dotacemi</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-icon">
+                        <div class="step-number">04</div>
+                    </div>
+                    <div class="step-content">
+                        <h3>Profesionální instalace</h3>
+                        <p>Instalaci provádí naši certifikovaní technici s dlouholetou praxí. Používáme pouze kvalitní komponenty a materiály. Garantujeme kvalitu provedení a dodržení termínů.</p>
+                        <div class="step-features">
+                            <span>✓ Certifikovaní technici</span>
+                            <span>✓ Kvalitní komponenty</span>
+                            <span>✓ Dodržení termínů</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-icon">
+                        <div class="step-number">05</div>
+                    </div>
+                    <div class="step-content">
+                        <h3>Předání a následný servis</h3>
+                        <p>Po dokončení instalace provedeme řádné předání systému včetně zaškolení v ovládání. Zajistíme pravidelný servis a údržbu pro dlouhodobou a bezproblémovou funkčnost.</p>
+                        <div class="step-features">
+                            <span>✓ Kompletní zaškolení</span>
+                            <span>✓ Záruka na práce</span>
+                            <span>✓ Pravidelný servis</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section class="brands">
+        <div class="container">
+            <h2>Spolupracujeme s renomovanými značkami</h2>
+            <div class="brands-logos">
+                <img src="https://via.placeholder.com/120x60?text=Daikin" alt="Daikin">
+                <img src="https://via.placeholder.com/120x60?text=LG" alt="LG">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="kontakt" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Kontaktujte nás</h2>
+                    <p>Rádi vám poradíme s výběrem nejvhodnějšího řešení pro váš domov nebo podnik.</p>
+                    <div class="contact-details">
+                        <p><strong>Telefon:</strong> <a href="tel:+420797757684">+420 797 757 684</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:info@reftech.cz">info@reftech.cz</a></p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <h3>Poptávkový formulář</h3>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="name">Jméno a příjmení *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefon *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="company">Firma (nepovinné)</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="interest">Zájem o službu *</label>
+                            <select id="interest" name="interest" required>
+                                <option value="">Vyberte službu</option>
+                                <option value="tepelna-cerpadla">Tepelná čerpadla vzduch-voda</option>
+                                <option value="tepelna-cerpadla-zeme">Tepelná čerpadla země-voda</option>
+                                <option value="klimatizace-split">Split klimatizace</option>
+                                <option value="klimatizace-multisplit">Multi-split systémy</option>
+                                <option value="servis">Servis a údržba</option>
+                                <option value="konzultace">Konzultace a poradenství</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="message">Popis požadavků</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Popište prosím vaše požadavky, velikost prostoru, stávající vytápění apod."></textarea>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="gdpr" required>
+                            <span class="checkmark"></span>
+                            Souhlasím se zpracováním osobních údajů v souladu se <a href="#" target="_blank">zásadami ochrany osobních údajů</a> *
+                        </label>
+                    </div>
+                    <button type="submit" class="submit-button">
+                        <span>Odeslat nezávaznou poptávku</span>
+                        →
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <svg width="120" height="50" viewBox="0 0 120 50" fill="none">
+                        <circle cx="25" cy="25" r="20" fill="#fff"/>
+                        <text x="50" y="32" font-family="Roboto, sans-serif" font-size="20" font-weight="700" fill="#fff">Reftech</text>
+                    </svg>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h3>Produkty</h3>
+                        <ul>
+                            <li><a href="#tepelna-cerpadla">Tepelná čerpadla</a></li>
+                            <li><a href="#klimatizace">Klimatizace</a></li>
+                            <li><a href="#servis">Servis</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Kontakt</h3>
+                        <ul>
+                            <li><a href="tel:+420797757684">+420 797 757 684</a></li>
+                            <li><a href="mailto:info@reftech.cz">info@reftech.cz</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Informace</h3>
+                        <ul>
+                            <li><a href="#">Články</a></li>
+                            <li><a href="#">Ochrana osobních údajů</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Reftech.cz. Všechna práva vyhrazena.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
